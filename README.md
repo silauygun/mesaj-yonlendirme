@@ -2,7 +2,7 @@
 
 Gelen müşteri mesajını konusuna, duygusuna ve önceliğine göre etiketleyip ilgili birime yönlendiren bir API ve yönetim paneli.
 
-**Canlı demo:** _yayınladıktan sonra bağlantıyı buraya ekle_ (ücretsiz sunucu uykudaysa açılması bir dakika sürebilir)
+https://mesaj-yonlendirme.onrender.com
 
 ## Nasıl çalışıyor?
 
