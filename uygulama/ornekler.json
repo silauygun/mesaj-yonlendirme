@@ -1,0 +1,8 @@
+[
+ ["Aldığım kettle ikinci gün çalışmayı bıraktı, düğmesine basınca hiçbir şey olmuyor.", "teknik", "Kettle ikinci gün bozulmuş, çalışmıyor"],
+ ["Aynı sipariş için kartımdan iki kez para çekilmiş, birini iade eder misiniz?", "odeme", "Karttan çift çekim yapılmış, iade istiyor"],
+ ["Siparişim 8 gündür dağıtımda görünüyor, kimse bilgi vermiyor.", "kargo", "Sipariş 8 gündür dağıtımda, bilgi istiyor"],
+ ["Mavi istemiştim siyah gelmiş, değişim yapmak istiyorum.", "iade", "Yanlış renk gelmiş, değişim istiyor"],
+ ["Bu kılıf A56 modeline uyumlu mu?", "bilgi", "Kılıfın A56 uyumluluğunu soruyor"],
+ ["Çok hızlı geldi, paketleme de harikaydı, teşekkür ederim.", "diger", "Hızlı teslimat ve paketleme için teşekkür"]
+]

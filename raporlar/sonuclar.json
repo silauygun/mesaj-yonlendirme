@@ -1,0 +1,181 @@
+{
+  "mesaj": 55,
+  "kural": {
+    "dogruluk": 0.582,
+    "makro_f1": 0.617,
+    "hazir": "20/30",
+    "ogrenci": "8/15",
+    "gercek_yorum": "4/10",
+    "hatalar": [
+      {
+        "metin": "hafta sonu indirim olacak mı",
+        "sen": "bilgi",
+        "sistem": "diger"
+      },
+      {
+        "metin": "Bu nasıl bı kalite gömleğin üç düğmesi yok böyle ürün göndermeye utanmıyor musunuz",
+        "sen": "teknik",
+        "sistem": "diger"
+      },
+      {
+        "metin": "iade kodu almıştım ama kargo görevlisi kodu kabul etmedi",
+        "sen": "kargo",
+        "sistem": "iade"
+      },
+      {
+        "metin": "macbookla çalışır mı bu klavye",
+        "sen": "bilgi",
+        "sistem": "diger"
+      },
+      {
+        "metin": "ilk yıkamada rengi attı kumaşı da inceymiş",
+        "sen": "teknik",
+        "sistem": "diger"
+      },
+      {
+        "metin": "Siyah pantolonun stoğu ne zaman yenilecek",
+        "sen": "bilgi",
+        "sistem": "diger"
+      },
+      {
+        "metin": "kulaklığın sağ tarafından ses gelmiyor",
+        "sen": "teknik",
+        "sistem": "diger"
+      },
+      {
+        "metin": "Elime ulaştı gayet kaliteli bir ürün paketleme de çok özenli teşekkür ederim memnun kaldim",
+        "sen": "diger",
+        "sistem": "kargo"
+      },
+      {
+        "metin": "arabada aux girisine taktim usb yi gormedi calismadi.duger muzik aletlerinde denemedim.",
+        "sen": "teknik",
+        "sistem": "diger"
+      },
+      {
+        "metin": "Ürün hem geç geldi hem de rengi yanlış gerçekten hayal kırıklığı",
+        "sen": "teknik",
+        "sistem": "diger"
+      },
+      {
+        "metin": "aldim ama hiç begenmedim sesi cıkmıyor elbise koptu hemen kafa tarafinda deliklıydi umdugumdan kotüydu acıkcasi bir bile çok",
+        "sen": "teknik",
+        "sistem": "diger"
+      },
+      {
+        "metin": "Kulaklık bozukmuş sol taraf cızırdıyor iade İstiyorum",
+        "sen": "teknik",
+        "sistem": "iade"
+      },
+      {
+        "metin": "Faturam adresime gelmedi ilgilenir misiniz",
+        "sen": "odeme",
+        "sistem": "kargo"
+      },
+      {
+        "metin": "ürün resimdeki gibi değişik bişey gelmedi.",
+        "sen": "diger",
+        "sistem": "kargo"
+      },
+      {
+        "metin": "indirim kodu sepette çalışmadı tam fiyat ödedim",
+        "sen": "odeme",
+        "sistem": "teknik"
+      },
+      {
+        "metin": "14 gün geçti ama ürünü hiç açmadım yine de geri verebilir miyim",
+        "sen": "iade",
+        "sistem": "diger"
+      },
+      {
+        "metin": "sepetteki 3 üründen 2si çıktı kutudan",
+        "sen": "kargo",
+        "sistem": "diger"
+      },
+      {
+        "metin": "ipad i çok yavas şarj ediyor 24 saat fişte takılı kaldı %50 si anca doldu. iphone telefonum olmadığı için telefonu nasıl şarj eder bilmiyorum.teslimat olarak hızlı .",
+        "sen": "teknik",
+        "sistem": "kargo"
+      },
+      {
+        "metin": "bugün gelecek deniyordu akşam oldu hala yok",
+        "sen": "kargo",
+        "sistem": "diger"
+      },
+      {
+        "metin": "resimdekinden daha kucuk . zigolarin monte edilmis sekli hic saglam degil. imjani olan daha iyi bisey baksin.",
+        "sen": "teknik",
+        "sistem": "diger"
+      },
+      {
+        "metin": "mükemmel ürün hepsi burada ve yurtiçi kargo farkıyla ürün iki gün içinde teslim edildi teşekkürler.",
+        "sen": "diger",
+        "sistem": "kargo"
+      },
+      {
+        "metin": "1 hafta oldu hala kargoya vermediniz. Para iadesi istiyorum.",
+        "sen": "iade",
+        "sistem": "odeme"
+      },
+      {
+        "metin": "adaptörden duman çıktı prizden zor çektim",
+        "sen": "teknik",
+        "sistem": "diger"
+      }
+    ]
+  },
+  "gemini": {
+    "dogruluk": 0.836,
+    "makro_f1": 0.844,
+    "hazir": "27/30",
+    "ogrenci": "11/15",
+    "gercek_yorum": "8/10",
+    "hatalar": [
+      {
+        "metin": "Bu nasıl bı kalite gömleğin üç düğmesi yok böyle ürün göndermeye utanmıyor musunuz",
+        "sen": "teknik",
+        "sistem": "iade"
+      },
+      {
+        "metin": "iade kodu almıştım ama kargo görevlisi kodu kabul etmedi",
+        "sen": "kargo",
+        "sistem": "iade"
+      },
+      {
+        "metin": "bu arada 07-05-2015 tarihinde urunu aldim ancak kargo ucretsiz degil.",
+        "sen": "kargo",
+        "sistem": "odeme"
+      },
+      {
+        "metin": "Ürün hem geç geldi hem de rengi yanlış gerçekten hayal kırıklığı",
+        "sen": "teknik",
+        "sistem": "iade"
+      },
+      {
+        "metin": "Kulaklık bozukmuş sol taraf cızırdıyor iade İstiyorum",
+        "sen": "teknik",
+        "sistem": "iade"
+      },
+      {
+        "metin": "ürün resimdeki gibi değişik bişey gelmedi.",
+        "sen": "diger",
+        "sistem": "iade"
+      },
+      {
+        "metin": "Ürün hem bozuk hem de istediğim ürün değil niye bana bunu yolladinix",
+        "sen": "teknik",
+        "sistem": "iade"
+      },
+      {
+        "metin": "sepetteki 3 üründen 2si çıktı kutudan",
+        "sen": "kargo",
+        "sistem": "iade"
+      },
+      {
+        "metin": "mağazadan teslim alabiliyor muyuz",
+        "sen": "kargo",
+        "sistem": "bilgi"
+      }
+    ]
+  }
+}
